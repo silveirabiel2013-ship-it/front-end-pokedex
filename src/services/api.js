@@ -5,7 +5,7 @@ const api = axios.create({
 });
 
 export const buscarPokemons = async (limit = 20, offset = 0) => {
-  const response = await api.get(`/pokemon?limit=${limit}&offset=${offset}`);
+  const response = await api.get(`/?limit=${limit}&offset=${offset}`);
   return response.data;
 };
 
